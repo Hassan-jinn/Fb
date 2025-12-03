@@ -1,0 +1,5 @@
+{
+  "name": "FB Master Control",
+  "description": "A professional dashboard to manage FB server campaigns, token persistence, and file storage.",
+  "requestFramePermissions": []
+}
